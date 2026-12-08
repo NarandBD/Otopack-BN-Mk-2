@@ -3,6 +3,72 @@
         "type": "sound_effect",
         "id" : "fire_gun",
         "volume" : 75,
+        "variant" : "cannon_3in_ordnance",
+        "files" : [
+           "guns/others/30mm_1.ogg",
+		   "guns/others/30mm_2.ogg",
+		   "guns/others/30mm_3.ogg",
+		   "guns/others/30mm_4.ogg"
+        ]
+    },
+	{
+        "type": "sound_effect",
+        "id" : "fire_gun_distant",
+        "volume" : 50,
+        "variant" : "cannon_3in_ordnance",
+        "files" : [
+           "guns/others/30mm_1.ogg",
+		   "guns/others/30mm_2.ogg",
+		   "guns/others/30mm_3.ogg",
+		   "guns/others/30mm_4.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "reload",
+        "volume" : 75,
+        "variant" : "cannon_3in_ordnance",
+        "files" : [
+            "guns/reload/others/flintlock.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "fire_gun",
+        "volume" : 75,
+        "variant" : "cannon_3in_makeshift",
+        "files" : [
+           "guns/others/30mm_1.ogg",
+		   "guns/others/30mm_2.ogg",
+		   "guns/others/30mm_3.ogg",
+		   "guns/others/30mm_4.ogg"
+        ]
+    },
+	{
+        "type": "sound_effect",
+        "id" : "fire_gun_distant",
+        "volume" : 50,
+        "variant" : "cannon_3in_makeshift",
+        "files" : [
+           "guns/others/30mm_1.ogg",
+		   "guns/others/30mm_2.ogg",
+		   "guns/others/30mm_3.ogg",
+		   "guns/others/30mm_4.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "reload",
+        "volume" : 75,
+        "variant" : "cannon_3in_makeshift",
+        "files" : [
+            "guns/reload/others/flintlock.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "fire_gun",
+        "volume" : 75,
         "variant" : "paintballgun",
         "files" : [
             "guns/others/bbgun_1.ogg",
@@ -565,6 +631,24 @@
         "type": "sound_effect",
         "id" : "fire_gun",
         "volume" : 75,
+        "variant" : "super_soaker",
+        "files" : [
+            "guns/others/watercannon.ogg"
+        ]
+    },
+	{
+        "type": "sound_effect",
+        "id" : "fire_gun_distant",
+        "volume" : 40,
+        "variant" : "super_soaker",
+        "files" : [
+            "guns/others/watercannon.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "fire_gun",
+        "volume" : 75,
         "variant" : "chemical_thrower",
         "files" : [
             "guns/others/chemical_thrower.ogg"
@@ -584,6 +668,34 @@
         "id" : "reload",
         "volume" : 75,
         "variant" : "chemical_thrower",
+        "files" : [
+            "guns/reload/flammable/flammable_1.ogg",
+			"guns/reload/flammable/flammable_2.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "fire_gun",
+        "volume" : 75,
+        "variant" : "professional_chemical_thrower",
+        "files" : [
+            "guns/others/chemical_thrower.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "fire_gun_distant",
+        "volume" : 40,
+        "variant" : "professional_chemical_thrower",
+        "files" : [
+            "guns/others/chemical_thrower.ogg"
+        ]
+    },
+	{
+        "type": "sound_effect",
+        "id" : "reload",
+        "volume" : 75,
+        "variant" : "professional_chemical_thrower",
         "files" : [
             "guns/reload/flammable/flammable_1.ogg",
 			"guns/reload/flammable/flammable_2.ogg"
@@ -723,6 +835,37 @@
         ]
     },
 	{
+        "type": "sound_effect",  
+        "id" : "fire_gun",
+        "volume" : 75,
+        "variant" : "bola_net_launcher",
+        "files" : [
+            "guns/others/pneumatic_shotgun.ogg"
+        ]
+    },
+	{
+        "type": "sound_effect",  
+        "id" : "fire_gun_distant",
+        "volume" : 60,
+        "variant" : "bola_net_launcher",
+        "files" : [
+            "guns/others/pneumatic_shotgun.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "reload",
+        "volume" : 75,
+        "variant" : "pneumatic_shotgun",
+        "files" : [
+            "guns/reload/rifle_s/rifle_1.ogg",
+			"guns/reload/rifle_s/rifle_2.ogg",
+			"guns/reload/rifle_s/rifle_3.ogg",
+			"guns/reload/rifle_s/rifle_4.ogg",
+			"guns/reload/rifle_s/rifle_5.ogg"
+        ]
+    },
+	{
         "type": "sound_effect",
         "id" : "fire_gun_distant",
         "volume" : 40,
@@ -825,6 +968,24 @@
         "type": "sound_effect",
         "id" : "fire_gun",
         "volume" : 75,
+        "variant" : "shuriken",
+        "files" : [
+            "guns/others/throw.ogg"
+        ]
+    },
+	{
+        "type": "sound_effect",
+        "id" : "fire_gun_distant",
+        "volume" : 40,
+        "variant" : "shuriken",
+        "files" : [
+            "guns/others/throw.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "fire_gun",
+        "volume" : 75,
         "variant" : "throwing_stick",
         "files" : [
             "guns/others/throw.ogg"
@@ -873,5 +1034,117 @@
         "files" : [
             "guns/reload/launcher/rocket.ogg"
         ]
-    }
+    },
+    {
+        "type": "sound_effect",
+        "id" : "fire_gun",
+        "volume" : 75,
+        "variant" : "lemat_revolver_shotgun",
+        "files" : [
+            "guns/00shot/00shot1.ogg",
+			"guns/00shot/00shot2.ogg",
+			"guns/00shot/00shot3.ogg",
+			"guns/00shot/00shot4.ogg",
+			"guns/00shot/00shot5.ogg"
+        ]
+    },
+	{
+        "type": "sound_effect",
+        "id" : "fire_gun_distant",
+        "volume" : 60,
+        "variant" : "lemat_revolver_shotgun",
+        "files" : [
+            "guns/00shot/00shot1.ogg",
+			"guns/00shot/00shot2.ogg",
+			"guns/00shot/00shot3.ogg",
+			"guns/00shot/00shot4.ogg",
+			"guns/00shot/00shot5.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "reload",
+        "volume" : 75,
+        "variant" : "lemat_revolver_shotgun",
+        "files" : [
+            "guns/reload/others/flintlock.ogg"
+        ]
+    },
+	{
+        "type": "sound_effect",
+        "id" : "fire_gun_distant",
+        "volume" : 75,
+        "variant" : "slingshot_cannon",
+        "files" : [
+            "guns/others/slingshot.ogg"
+        ]
+    },
+	{
+        "type": "sound_effect",
+        "id" : "fire_gun_distant",
+        "volume" : 40,
+        "variant" : "slingshot_cannon",
+        "files" : [
+            "guns/others/slingshot.ogg"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "reload",
+        "volume" : 75,
+        "variant" : "slingshot_cannon",
+        "files" : [
+            "guns/crossbows/reload_1.ogg",
+			"guns/crossbows/reload_2.ogg"
+        ]
+    },
+  {
+    "type": "sound_effect",
+    "id": "fire_gun",
+    "volume": 75,
+    "variant": "oldguard_rifle",
+    "files": [
+      "guns/223/223_1.ogg",
+      "guns/223/223_2.ogg",
+      "guns/223/223_3.ogg",
+      "guns/223/223_4.ogg",
+      "guns/223/223_5.ogg",
+      "guns/223/223_6.ogg",
+      "guns/223/223_7.ogg",
+      "guns/223/223_8.ogg",
+      "guns/223/223_9.ogg",
+      "guns/223/223_10.ogg"
+    ]
+  },
+  {
+    "type": "sound_effect",
+    "id": "fire_gun_distant",
+    "volume": 60,
+    "variant": "oldguard_rifle",
+    "files": [
+      "guns/223/223_1.ogg",
+      "guns/223/223_2.ogg",
+      "guns/223/223_3.ogg",
+      "guns/223/223_4.ogg",
+      "guns/223/223_5.ogg",
+      "guns/223/223_6.ogg",
+      "guns/223/223_7.ogg",
+      "guns/223/223_8.ogg",
+      "guns/223/223_9.ogg",
+      "guns/223/223_10.ogg"
+    ]
+  },
+  {
+    "type": "sound_effect",
+    "id": "reload",
+    "volume": 75,
+    "variant": "oldguard_rifle",
+    "files": [
+      "guns/reload/rifle/rifle_1.ogg",
+      "guns/reload/rifle/rifle_2.ogg",
+      "guns/reload/rifle/rifle_3.ogg",
+      "guns/reload/rifle/rifle_4.ogg",
+      "guns/reload/rifle/rifle_5.ogg"
+    ]
+  }
 ]
